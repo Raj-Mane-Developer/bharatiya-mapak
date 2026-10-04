@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bhartiya-mapak.vercel.app/sitemap.xml

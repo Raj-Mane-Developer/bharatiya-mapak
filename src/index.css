@@ -1,0 +1,891 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-parchment: #F7F3E8;
+    --bg-card: #FCFAF2;
+    --bg-sand: #E4DFC8;
+    --copper-primary: #B5651D;
+    --copper-dark: #8C3F0D;
+    --maroon-dark: #5B2333;
+    --maroon-light: #7A3345;
+    --gold-accent: #C9A227;
+    --gold-light: #F3E5AB;
+    --text-main: #333333;
+    --text-heading: #5B2333;
+    --border-copper: #B5651D;
+    --border-gold: #C9A227;
+    --border-warm: #E2D7C3;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: #F7F3E8;
+    color: #333333;
+    background-image: 
+      radial-gradient(#C9A227 0.6px, transparent 0.6px),
+      radial-gradient(#5B2333 0.6px, #F7F3E8 0.6px);
+    background-size: 24px 24px;
+    background-position: 0 0, 12px 12px;
+  }
+
+  h1, h2, h3, .font-serif, .font-serif-heading {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+  }
+
+  .font-mono, .font-mono-num {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+/* Custom scrollbars with Natural Tones parchment style */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #E4DFC8;
+}
+::-webkit-scrollbar-thumb {
+  background: #C9A227;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B5651D;
+}
+
+/* Modern Tools Lab */
+.modern-page{padding:8px 0 40px}.modern-hero{position:relative;overflow:hidden;padding:42px 34px;border-radius:28px;background:linear-gradient(135deg,#32111d 0%,#5b2333 52%,#8c3f0d 100%);color:#fff;box-shadow:0 22px 60px rgba(91,35,51,.22);border:1px solid rgba(201,162,39,.5)}
+.modern-hero:after{content:"";position:absolute;width:380px;height:380px;border:1px solid rgba(243,229,171,.18);border-radius:50%;right:-100px;top:-170px;box-shadow:0 0 0 34px rgba(243,229,171,.035),0 0 0 68px rgba(243,229,171,.025)}
+.eyebrow{display:flex;align-items:center;gap:8px;color:#f3e5ab;font:700 11px/1 Plus Jakarta Sans,sans-serif;letter-spacing:.16em;text-transform:uppercase}.modern-hero h1{font-size:clamp(2.4rem,5vw,4.4rem);line-height:.94;margin:16px 0 14px;max-width:760px;color:#fff}.modern-hero>p{max-width:760px;color:rgba(255,255,255,.78);font-size:1rem;line-height:1.7}.hero-pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.hero-pills span{padding:7px 11px;border:1px solid rgba(255,255,255,.16);border-radius:999px;background:rgba(255,255,255,.07);font-size:11px;font-weight:700}
+.tool-tabs{display:flex;gap:8px;overflow:auto;padding:18px 2px 14px;position:sticky;top:91px;z-index:20;background:rgba(247,243,232,.92);backdrop-filter:blur(12px)}.tool-tabs button{white-space:nowrap;border:1px solid #d9cdb7;background:#fffaf0;color:#5b2333;padding:10px 14px;border-radius:12px;font-weight:800;font-size:12px;cursor:pointer}.tool-tabs button.active{background:#5b2333;color:#fff;border-color:#5b2333;box-shadow:0 7px 18px rgba(91,35,51,.15)}
+.tool-card{background:rgba(252,250,242,.96);border:1px solid #dfd3be;border-radius:24px;padding:24px;box-shadow:0 14px 35px rgba(69,43,26,.08);margin-bottom:18px}.tool-card-head{display:flex;gap:13px;align-items:center;margin-bottom:20px}.tool-icon{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:#5b2333;color:#f3e5ab;box-shadow:inset 0 0 0 1px rgba(201,162,39,.4)}.tool-card h2{font-family:Cormorant Garamond,Georgia,serif;color:#5b2333;font-size:29px;line-height:1;margin:0}.tool-card-head p{margin:5px 0 0;color:#75665b;font-size:12px}.tool-grid{display:grid;gap:24px}.tool-grid.two{grid-template-columns:minmax(270px,.82fr) minmax(330px,1.18fr)}.field{display:block;margin:0 0 12px}.field>span{display:block;font-size:11px;font-weight:800;color:#6d5b4d;margin-bottom:5px}.field-input{display:flex;border:1px solid #d7c8b2;background:#fff;border-radius:11px;overflow:hidden}.field input{width:100%;padding:10px 11px;border:0;outline:0;background:transparent;font:600 13px JetBrains Mono,monospace;color:#30251f}.field-input b{display:grid;place-items:center;padding:0 10px;background:#f3eadc;color:#765f4d;font:700 11px Plus Jakarta Sans,sans-serif}.result-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:15px}.result-grid>div{padding:12px;border-radius:13px;background:#f4eddf;border:1px solid #e3d6c0}.result-grid small{display:block;color:#806f60;font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.04em}.result-grid strong{display:block;color:#5b2333;font:800 17px JetBrains Mono,monospace;margin-top:4px}.result-grid .small-result{font:800 11px Plus Jakarta Sans,sans-serif;line-height:1.25}.diagram{border:1px solid #dfd3be;border-radius:18px;background:linear-gradient(180deg,#fffdf7,#f3eadc);min-height:290px;display:flex;flex-direction:column;justify-content:center;overflow:hidden}.diagram svg{width:100%;height:260px}.diagram-caption{font-size:10px;color:#806f60;padding:8px 13px 12px;text-align:center;border-top:1px solid #e6dccb}.glass-shape{fill:#dbe8e6;stroke:#5b2333;stroke-width:3}.ray{stroke-width:3;fill:none}.incident{stroke:#b5651d}.inside{stroke:#5b2333}.emergent{stroke:#c9a227}.normal{stroke:#aaa;stroke-dasharray:6 5}.prism-diagram text{font:600 11px Plus Jakarta Sans,sans-serif;fill:#5b2333}.axis{stroke:#b8a995;stroke-width:1}.mirror-line{stroke:#5b2333;stroke-width:8}.mirror-curve{fill:none;stroke:#5b2333;stroke-width:8}.object-ray,.image-ray{stroke:#b5651d;stroke-width:3}.image-ray{stroke:#5b2333}.arrowhead{fill:#b5651d}.lens-shape{fill:#dbe8e6;stroke:#5b2333;stroke-width:3}.ray-light{stroke:#b5651d;stroke-width:2;fill:none}.dashed{stroke-dasharray:7 6}.segmented{display:flex;background:#eee5d6;border:1px solid #dfd3be;padding:4px;border-radius:11px;margin-bottom:14px;gap:4px}.segmented button{border:0;background:transparent;border-radius:8px;padding:8px 11px;font-size:11px;font-weight:800;color:#725f50;cursor:pointer}.segmented button.selected{background:#5b2333;color:#fff}.explain-box{margin-top:18px;padding:14px 16px;border-radius:16px;background:#f6efe2;border:1px solid #e1d5c2}.explain-box button{border:0;background:none;padding:0;display:flex;align-items:center;gap:7px;color:#5b2333;font-weight:900;font-size:12px}.explain-box div{color:#5f5146;font-size:12px;line-height:1.65}.explain-box p{margin:8px 0 0}.micro-note{font-size:11px;color:#8b7766}.accuracy-note{display:flex;gap:12px;align-items:flex-start;padding:16px 18px;border-radius:16px;background:#2f4738;color:#fff;border:1px solid #496b55;margin-top:14px}.accuracy-note svg{color:#c9e8b8;flex:none;margin-top:2px}.accuracy-note p{margin:4px 0 0;color:rgba(255,255,255,.76);font-size:11px;line-height:1.6}.precision-panel{border:1px solid #dfd3be;border-radius:18px;background:#fffdf7;padding:20px}.big-number{font:800 34px JetBrains Mono,monospace;color:#5b2333;border-bottom:1px solid #eadfce;padding-bottom:13px;margin-bottom:12px}.big-number span{font-size:14px;color:#887565}.formula-line{font:600 11px JetBrains Mono,monospace;color:#6c5a4c;padding:7px 0;border-bottom:1px dashed #e6dbc9}.ruler-visual{margin-top:22px}.main-scale,.vernier-scale{position:relative;height:55px;background:#f5e9d4;border-top:3px solid #5b2333;border-bottom:1px solid #bda98e}.main-scale i,.vernier-scale i{position:absolute;top:0;height:30px;border-left:1px solid #6b5a4b;font-style:normal}.main-scale i b,.vernier-scale i b{position:absolute;top:33px;left:-4px;font:700 8px JetBrains Mono,monospace;color:#6b5a4b}.vernier-scale{height:50px;margin-top:18px;background:#e9dfcf;border-bottom:3px solid #b5651d;transition:.2s}.vernier-scale i{height:26px;border-color:#b5651d}.screw-visual{height:95px;margin-top:18px;position:relative;overflow:hidden;background:repeating-linear-gradient(90deg,#f0e6d6 0 8px,#e1d3be 8px 10px);border-radius:12px}.sleeve{position:absolute;left:5%;top:35px;width:52%;height:25px;background:#d1bda1;border:2px solid #8e7964;border-radius:5px}.thimble{position:absolute;right:10%;top:16px;width:33%;height:63px;background:repeating-linear-gradient(0deg,#b58f62 0 5px,#d1b58d 5px 8px);border:2px solid #80664e;border-radius:15px}.converter-strip{background:#fffdf7;border:1px solid #dfd3be;border-radius:18px;padding:18px}.convert-row{display:grid;grid-template-columns:1.1fr .75fr auto .75fr 1.2fr;gap:10px;align-items:end}.convert-row select{height:40px;border:1px solid #d7c8b2;border-radius:10px;background:#fff;padding:0 10px;color:#5b2333;font-weight:800}.convert-row .field{margin:0}.arrow{font-size:20px;color:#b5651d;font-weight:900;text-align:center}.conversion-result{height:40px;border-radius:10px;background:#5b2333;color:#fff;padding:0 12px;display:flex;align-items:center;justify-content:center;font:800 15px JetBrains Mono,monospace}.conversion-result small{font:700 10px Plus Jakarta Sans,sans-serif;color:#f3e5ab;margin-left:5px}
+@media(max-width:800px){.tool-grid.two{grid-template-columns:1fr}.modern-hero{padding:30px 22px}.tool-tabs{top:0}.convert-row{grid-template-columns:1fr 1fr}.arrow{display:none}.conversion-result{grid-column:1/-1}.modern-hero h1{font-size:2.6rem}}
+.instrument-gallery{margin:28px 0}.gallery-head{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:end;margin-bottom:15px}.gallery-head h2{font-family:Cormorant Garamond,Georgia,serif;font-size:35px;color:#5b2333;margin:7px 0 0;line-height:1}.gallery-head>p{margin:0;color:#77685b;font-size:12px;line-height:1.7}.eyebrow.dark{color:#8c3f0d}.instrument-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.instrument-card{min-height:190px;padding:17px;border-radius:18px;background:#fffaf1;border:1px solid #dfd3be;box-shadow:0 8px 22px rgba(69,43,26,.06);transition:.2s}.instrument-card:hover{transform:translateY(-3px);box-shadow:0 14px 28px rgba(69,43,26,.1);border-color:#c9a227}.instrument-orb{width:40px;height:40px;border-radius:13px;background:#f0e2cb;color:#5b2333;display:grid;place-items:center;margin-bottom:12px}.instrument-card h3{font-family:Cormorant Garamond,Georgia,serif;color:#5b2333;font-size:20px;line-height:1;margin:0 0 7px}.instrument-card p{font-size:10.5px;line-height:1.55;color:#746458;margin:0 0 12px}.instrument-card code{display:block;background:#f1e8da;color:#6f4a31;border-radius:8px;padding:7px;font:700 9px JetBrains Mono,monospace;white-space:normal}@media(max-width:1100px){.instrument-grid{grid-template-columns:repeat(3,1fr)}}@media(max-width:650px){.gallery-head{grid-template-columns:1fr}.instrument-grid{grid-template-columns:1fr 1fr}.instrument-card{min-height:0}}
+.lens-type-grid{flex-wrap:wrap}.lens-type-grid button{flex:1 1 150px;min-width:140px}
+@media(max-width:800px){.lens-type-grid button{flex-basis:44%}}
+
+/* ===== Bharatiya Mapak visual refresh ===== */
+.bm-navbar-top{
+  background:rgba(255,253,247,.97);
+  color:#3f2a23;
+  border-bottom:1px solid #d9c39a;
+  box-shadow:0 8px 28px rgba(76,45,25,.08);
+}
+.bm-navbar-top > div{max-width:1440px}
+.bm-brand-logo{
+  width:52px;height:52px;border-radius:14px;overflow:hidden;
+  border:1px solid #c9a227;background:#5b2333;
+  box-shadow:0 6px 18px rgba(91,35,51,.16);
+}
+.bm-brand-logo img{display:block;width:100%;height:100%;object-fit:cover}
+.bm-view-switch{background:#fffaf0;border-color:#d9cdb7}
+.bm-nav-button{background:#fffaf0;color:#5b2333;border-color:#d9cdb7}
+.bm-nav-button:hover{background:#fff4dc;border-color:#c9a227}
+.bm-nav-button.active{background:#5b2333;color:#fff;border-color:#5b2333;box-shadow:0 6px 16px rgba(91,35,51,.15)}
+.bm-language{background:#fffaf0;border-color:#c9a227}
+.bm-category-bar{background:rgba(255,253,247,.98);color:#5b2333;border-bottom:1px solid #dfd3be;box-shadow:0 5px 16px rgba(76,45,25,.05)}
+.bm-category-bar nav{padding-top:8px;padding-bottom:8px}
+.bm-category-bar.hidden{display:none}
+
+.yantra-page{max-width:1440px;margin:0 auto;padding-bottom:30px}
+.yantra-hero{
+  border:1px solid #d8b85c;
+  background:
+    radial-gradient(circle at 82% 20%,rgba(201,162,39,.12),transparent 24%),
+    linear-gradient(135deg,#fffdf7 0%,#f8f0df 62%,#f3e4c8 100%);
+  box-shadow:0 18px 50px rgba(76,45,25,.09);
+}
+.yantra-hero > div{min-height:230px;display:flex;flex-direction:column;justify-content:center}
+.yantra-eyebrow{color:#9a5b18}
+.yantra-hero-title{color:#5b2333;max-width:850px;letter-spacing:-.02em}
+.yantra-hero-copy{color:#66564c;line-height:1.75}
+.yantra-stat-row{color:#5b2333}
+.yantra-stat{background:#fff8e8;border:1px solid #d8bf7b;box-shadow:0 4px 12px rgba(76,45,25,.05)}
+.yantra-library{border-color:#e1d4bf;box-shadow:0 14px 35px rgba(76,45,25,.07)}
+.yantra-library h2{letter-spacing:-.01em}
+.yantra-study{border-color:#d8b85c;box-shadow:0 18px 48px rgba(76,45,25,.09)}
+.yantra-study > div:first-child{background:linear-gradient(135deg,#fffdf7,#f7efdf)!important}
+
+/* Make the technical library feel like a horizontal instrument rail. */
+.yantra-library .snap-x{scrollbar-width:thin;padding-top:4px}
+.yantra-library .snap-x > button{box-shadow:0 6px 16px rgba(76,45,25,.05)}
+.yantra-library .snap-x > button:hover{box-shadow:0 10px 22px rgba(76,45,25,.10)}
+.yantra-library .snap-x > button > div:first-child{background:linear-gradient(180deg,#fffdf7,#f5ead7)!important}
+
+/* Modern tools: same light academic visual language, no dark hero. */
+.modern-lab-page{max-width:1440px;margin:0 auto;padding-bottom:34px}
+.modern-hero{
+  padding:42px 42px 38px!important;
+  border-radius:26px!important;
+  background:
+    radial-gradient(circle at 84% 20%,rgba(201,162,39,.16),transparent 26%),
+    linear-gradient(135deg,#fffdf7 0%,#f8f0df 60%,#f1e2c6 100%)!important;
+  color:#33251f!important;
+  border:1px solid #d8b85c!important;
+  box-shadow:0 18px 50px rgba(76,45,25,.09)!important;
+}
+.modern-hero:after{border-color:rgba(91,35,51,.10)!important;box-shadow:0 0 0 34px rgba(91,35,51,.025),0 0 0 68px rgba(201,162,39,.025)!important}
+.modern-hero .eyebrow{color:#9a5b18!important}
+.modern-hero h1{color:#5b2333!important;max-width:850px}
+.modern-hero>p{color:#66564c!important;max-width:820px}
+.hero-pills span{color:#5b2333;border-color:#d8c49c;background:#fff8e8}
+.tool-tabs{top:78px!important;background:rgba(247,243,232,.96)!important;border-bottom:1px solid #dfd3be}
+.tool-tabs button{box-shadow:0 3px 10px rgba(76,45,25,.04)}
+.tool-tabs button.active{background:#5b2333!important;border-color:#5b2333!important;color:#fff!important}
+.tool-card{box-shadow:0 12px 32px rgba(76,45,25,.07)!important}
+
+@media (max-width:900px){
+  .bm-navbar-top .max-w-7xl{align-items:flex-start}
+  .bm-nav-actions{width:100%;justify-content:flex-start}
+  .modern-hero{padding:32px 24px!important}
+  .tool-tabs{top:0!important}
+}
+@media (max-width:600px){
+  .bm-brand-logo{width:46px;height:46px}
+  .yantra-hero-title{font-size:2.4rem!important}
+  .modern-hero h1{font-size:2.6rem!important}
+}
+
+/* ===== V4 light-premium academic polish ===== */
+body{
+  background:
+    radial-gradient(circle at 12% 8%,rgba(201,162,39,.08),transparent 20%),
+    radial-gradient(circle at 88% 14%,rgba(91,35,51,.06),transparent 22%),
+    #f7f3e8;
+  color:#33251f;
+}
+
+/* Yantra page: stronger contrast so the hero never looks washed out. */
+.yantra-page{max-width:1440px;padding:10px 0 42px}
+.yantra-hero{position:relative;border-radius:28px!important;background:
+  radial-gradient(circle at 84% 22%,rgba(201,162,39,.18),transparent 25%),
+  linear-gradient(135deg,#fffdf8 0%,#fbf3e2 58%,#f0dfbe 100%)!important;
+  border:1px solid #d7b45a!important;box-shadow:0 18px 46px rgba(91,35,51,.09)!important}
+.yantra-hero > div{min-height:250px!important;padding:42px 42px!important}
+.yantra-eyebrow{color:#9a5b18!important}
+.yantra-hero-title{font-size:clamp(2.8rem,5vw,4.6rem)!important;color:#5b2333!important;line-height:.98!important}
+.yantra-hero-copy{font-size:1rem!important;color:#62534a!important;max-width:850px!important}
+.yantra-stat-row{color:#5b2333!important}
+.yantra-stat{color:#5b2333!important;background:#fff8e8!important;border:1px solid #c9a227!important;font-weight:800!important;box-shadow:0 6px 16px rgba(91,35,51,.06)}
+.yantra-library,.yantra-study{background:#fffdf8!important;border:1px solid #dfc98e!important;box-shadow:0 18px 44px rgba(91,35,51,.07)!important}
+.yantra-library{padding:20px!important;border-radius:24px!important}
+.yantra-study{border-radius:24px!important}
+.yantra-library .snap-x > button{background:#fffaf0!important;border-color:#e0d1b5!important}
+.yantra-library .snap-x > button[data-active="true"]{border-color:#c9a227!important}
+.yantra-study > div:first-child{background:linear-gradient(135deg,#fffdf8,#f7ead5)!important}
+
+/* Modern tools: light parchment canvas with burgundy/gold structure. */
+.modern-lab-page{max-width:1440px;padding:10px 0 48px}
+.modern-hero{
+  min-height:250px;
+  display:flex;flex-direction:column;justify-content:center;
+  border-radius:28px!important;
+  background:
+    radial-gradient(circle at 85% 20%,rgba(201,162,39,.17),transparent 25%),
+    linear-gradient(135deg,#fffdf8 0%,#faf2e2 62%,#f0dfbf 100%)!important;
+  border:1px solid #d7b45a!important;
+  color:#33251f!important;
+  box-shadow:0 18px 48px rgba(91,35,51,.09)!important;
+}
+.modern-hero h1{color:#5b2333!important;letter-spacing:-.035em}
+.modern-hero>p{color:#65564d!important}
+.modern-hero .eyebrow{color:#9a5b18!important}
+.hero-pills span{color:#5b2333!important;background:#fff8e8!important;border-color:#d6bd7a!important}
+.tool-tabs{margin:0 0 16px;padding:10px!important;border:1px solid #dfcfad;border-radius:16px;background:rgba(255,253,248,.96)!important;box-shadow:0 8px 22px rgba(91,35,51,.06);top:84px!important}
+.tool-tabs button{padding:10px 15px!important;border-color:#ddcfb7!important;background:#fffaf1!important;color:#5b2333!important}
+.tool-tabs button.active{background:#5b2333!important;color:#fff!important;border-color:#5b2333!important;box-shadow:0 6px 14px rgba(91,35,51,.18)!important}
+.tool-card{border-color:#ddcda9!important;background:#fffdf8!important;border-radius:22px!important;box-shadow:0 16px 36px rgba(91,35,51,.07)!important}
+.tool-card-head{padding-bottom:15px;border-bottom:1px solid #eee2cd}
+.tool-icon{background:linear-gradient(135deg,#5b2333,#7b3047)!important;color:#f3e5ab!important}
+.diagram{background:linear-gradient(180deg,#fffefa,#f7efe1)!important;border-color:#ddcda9!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.8)}
+.diagram-label{font:800 12px 'Plus Jakarta Sans',sans-serif;letter-spacing:.04em}
+.object-label{fill:#9a5b18}.image-label{fill:#5b2333}.polished-label{font:800 10px 'Plus Jakarta Sans',sans-serif;fill:#8c3f0d;letter-spacing:.05em}.mirror-type-label{font:700 10px 'Plus Jakarta Sans',sans-serif;fill:#756054}
+.mirror-diagram .object-ray{stroke:#b5651d!important;stroke-width:4!important}.mirror-diagram .image-ray{stroke:#5b2333!important;stroke-width:4!important}.mirror-diagram .ray-light{stroke:#c9a227!important;stroke-width:2.5!important}.mirror-diagram .mirror-line,.mirror-diagram .mirror-curve{filter:drop-shadow(1px 2px 1px rgba(91,35,51,.15))}
+.state-note{display:flex;gap:8px;align-items:flex-start;margin-top:12px;padding:10px 12px;border-radius:12px;border:1px solid #dbcaa5;background:#fff8e8;color:#5b4b3f;font-size:11px;line-height:1.45}.state-note b{color:#5b2333}.state-note.warning{border-color:#d8aa7b;background:#fff3e8}.state-note.warning b{color:#9a4c18}
+.result-grid>div{background:linear-gradient(135deg,#fbf2e2,#f6ead6)!important;border-color:#e1d1b3!important}
+.result-grid strong{color:#5b2333!important}
+.explain-box{background:#fff8e8!important;border-color:#dfcc9c!important}
+.accuracy-note{background:linear-gradient(135deg,#5b2333,#743148)!important;border-color:#c9a227!important}
+.instrument-gallery{margin-top:36px}
+.instrument-card{background:#fffaf0!important;border-color:#dfcfb0!important}
+.instrument-card:hover{border-color:#c9a227!important}
+
+@media(max-width:900px){
+  .yantra-hero > div{padding:32px 24px!important}
+  .tool-tabs{top:0!important}
+}
+
+/* Prevent wide lab diagrams/cards from forcing the page wider than the viewport. */
+.modern-lab-page,.tool-card,.tool-grid,.diagram,.modern-hero,.tool-tabs,.yantra-page,.yantra-study,.yantra-library{min-width:0;max-width:100%}
+.tool-grid.two{grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr)}
+.diagram svg{display:block;max-width:100%}
+.mirror-diagram{min-width:0}
+@media(max-width:1100px){.tool-grid.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:800px){.tool-grid.two{grid-template-columns:1fr}}
+
+/* ============================================================
+   V5 — ROYAL PARCHMENT THEME
+   Light-first academic theme: parchment + burgundy + antique gold.
+   ============================================================ */
+:root{
+  --royal-burgundy:#651f36;
+  --royal-burgundy-deep:#4b1528;
+  --royal-burgundy-soft:#8a3b55;
+  --royal-gold:#c8a13a;
+  --royal-gold-deep:#a97d19;
+  --royal-cream:#fffaf0;
+  --royal-parchment:#f5eddd;
+  --royal-ink:#34241f;
+}
+
+body{
+  background:
+    radial-gradient(circle at 15% 5%,rgba(200,161,58,.11),transparent 22%),
+    radial-gradient(circle at 88% 18%,rgba(101,31,54,.075),transparent 25%),
+    linear-gradient(180deg,#fbf6eb 0%,#f5eddd 100%);
+  color:var(--royal-ink);
+}
+
+/* --- Global chrome --- */
+.bm-navbar-top{
+  background:rgba(255,250,240,.97)!important;
+  border-bottom:1px solid rgba(200,161,58,.72)!important;
+  box-shadow:0 5px 22px rgba(75,21,40,.09)!important;
+}
+.bm-brand-logo{
+  width:56px!important;height:56px!important;border-radius:16px!important;
+  border:2px solid var(--royal-gold)!important;
+  box-shadow:0 5px 16px rgba(101,31,54,.16)!important;
+}
+.bm-view-switch,.bm-nav-button,.bm-language{
+  background:#fffaf0!important;
+  border-color:#d9c58f!important;
+}
+.bm-nav-button{color:var(--royal-burgundy)!important}
+.bm-nav-button:hover{background:#f7ead0!important;border-color:var(--royal-gold)!important}
+.bm-nav-button.active,
+.bm-view-switch button[class*="bg-[#5B2333]"]{
+  background:var(--royal-burgundy)!important;
+  color:#fffaf0!important;
+  border-color:var(--royal-burgundy)!important;
+}
+.bm-category-bar{
+  background:linear-gradient(180deg,#fffaf0,#f6ecd8)!important;
+  border-bottom:1px solid #d8bd76!important;
+  box-shadow:0 4px 14px rgba(101,31,54,.07)!important;
+}
+
+/* --- Shared page frame --- */
+.yantra-page,.modern-lab-page{
+  position:relative;
+}
+.yantra-page:before,.modern-lab-page:before{
+  content:"";display:block;height:4px;border-radius:999px;
+  margin:2px 3% 18px;
+  background:linear-gradient(90deg,transparent 0%,var(--royal-gold) 18%,var(--royal-burgundy) 50%,var(--royal-gold) 82%,transparent 100%);
+  opacity:.9;
+}
+
+/* --- Yantra hero: make it visibly burgundy/gold while staying light --- */
+.yantra-hero{
+  position:relative!important;
+  overflow:hidden!important;
+  background:
+    radial-gradient(circle at 86% 18%,rgba(200,161,58,.22),transparent 23%),
+    radial-gradient(circle at 78% 85%,rgba(101,31,54,.08),transparent 25%),
+    linear-gradient(135deg,#fffaf0 0%,#f8efdD 58%,#efe0bf 100%)!important;
+  border:1px solid #d3b55e!important;
+  box-shadow:0 20px 52px rgba(75,21,40,.11)!important;
+}
+.yantra-hero:after{
+  content:"";position:absolute;right:-90px;top:-110px;width:360px;height:360px;
+  border:1px solid rgba(101,31,54,.14);border-radius:50%;
+  box-shadow:0 0 0 28px rgba(200,161,58,.045),0 0 0 56px rgba(101,31,54,.035),0 0 0 84px rgba(200,161,58,.025);
+  pointer-events:none;
+}
+.yantra-eyebrow{color:var(--royal-gold-deep)!important;letter-spacing:.24em!important}
+.yantra-hero-title{color:var(--royal-burgundy)!important;text-shadow:0 1px 0 #fff!important}
+.yantra-hero-copy{color:#5e4b43!important}
+.yantra-stat{
+  color:var(--royal-burgundy)!important;
+  background:rgba(255,250,240,.9)!important;
+  border:1px solid #c8a13a!important;
+}
+
+/* --- Yantra library becomes a premium horizontal instrument rail --- */
+.yantra-library{
+  background:rgba(255,250,240,.94)!important;
+  border:1px solid #dcc58b!important;
+  box-shadow:0 15px 38px rgba(75,21,40,.075)!important;
+}
+.yantra-library h2{color:var(--royal-burgundy)!important}
+.yantra-library .snap-x{
+  padding:7px 3px 15px!important;
+  border-top:1px solid #eadbb9;
+  border-bottom:1px solid #eadbb9;
+}
+.yantra-library .snap-x > button{
+  width:176px!important;min-height:172px!important;
+  background:linear-gradient(180deg,#fffdf8,#f8edda)!important;
+  border:1px solid #ddcba0!important;
+  border-radius:17px!important;
+  box-shadow:0 7px 17px rgba(75,21,40,.055)!important;
+}
+.yantra-library .snap-x > button:hover{
+  transform:translateY(-4px)!important;
+  border-color:#c8a13a!important;
+  box-shadow:0 13px 25px rgba(75,21,40,.11)!important;
+}
+.yantra-library .snap-x > button[class*="ring-2"]{
+  background:linear-gradient(180deg,#fff8e5,#f5e4bd)!important;
+  border:2px solid var(--royal-burgundy)!important;
+  box-shadow:0 10px 25px rgba(101,31,54,.13)!important;
+}
+.yantra-library .snap-x > button > div:first-child{
+  height:104px!important;
+  background:radial-gradient(circle,#fffdf8 0%,#f4e7ce 100%)!important;
+}
+
+/* --- Selected Yantra study --- */
+.yantra-study{
+  background:#fffdf8!important;
+  border:1px solid #d5b65e!important;
+  box-shadow:0 22px 55px rgba(75,21,40,.10)!important;
+}
+.yantra-study > div:first-child{
+  position:relative;
+  background:
+    linear-gradient(90deg,rgba(101,31,54,.035),transparent 45%,rgba(200,161,58,.09)),
+    linear-gradient(135deg,#fffdf8,#f6ead4)!important;
+  border-bottom:1px solid #ddc88f!important;
+}
+.yantra-study > div:first-child:after{
+  content:"";position:absolute;left:28px;right:28px;bottom:-1px;height:3px;
+  background:linear-gradient(90deg,var(--royal-burgundy),var(--royal-gold),transparent 75%);
+  border-radius:3px;
+}
+.yantra-study .rounded-xl.bg-\[\#FFF8E8\]{
+  background:linear-gradient(135deg,#fff9eb,#f7ecd8)!important;
+  border-color:#e1cf9f!important;
+}
+.yantra-study .rounded-xl.bg-\[\#F7F3E8\]{
+  background:#f8f0e1!important;border-color:#e0cfaa!important;
+}
+
+/* --- Modern Tools hero and tool rail --- */
+.modern-hero{
+  position:relative!important;overflow:hidden!important;
+  min-height:285px!important;
+  background:
+    radial-gradient(circle at 88% 20%,rgba(200,161,58,.24),transparent 23%),
+    radial-gradient(circle at 75% 90%,rgba(101,31,54,.075),transparent 27%),
+    linear-gradient(135deg,#fffaf0 0%,#f7edd9 58%,#efdfbd 100%)!important;
+  border:1px solid #d3b55e!important;
+  box-shadow:0 20px 52px rgba(75,21,40,.11)!important;
+}
+.modern-hero:before{
+  content:"";position:absolute;inset:16px;border:1px solid rgba(101,31,54,.09);border-radius:20px;pointer-events:none;
+}
+.modern-hero:after{
+  width:390px!important;height:390px!important;right:-110px!important;top:-180px!important;
+  border-color:rgba(101,31,54,.14)!important;
+  box-shadow:0 0 0 30px rgba(200,161,58,.055),0 0 0 60px rgba(101,31,54,.035),0 0 0 90px rgba(200,161,58,.025)!important;
+}
+.modern-hero .eyebrow{color:var(--royal-gold-deep)!important}
+.modern-hero h1{color:var(--royal-burgundy)!important;max-width:900px!important}
+.modern-hero>p{color:#5f4c43!important}
+.hero-pills span{
+  color:var(--royal-burgundy)!important;
+  background:#fffaf0!important;
+  border-color:#d1b66b!important;
+  box-shadow:0 3px 9px rgba(75,21,40,.05);
+}
+.tool-tabs{
+  border:1px solid #dcc58b!important;
+  background:rgba(255,250,240,.96)!important;
+  box-shadow:0 9px 22px rgba(75,21,40,.07)!important;
+}
+.tool-tabs button{
+  background:#fffaf0!important;color:var(--royal-burgundy)!important;
+  border-color:#dfcfaa!important;
+}
+.tool-tabs button:hover{background:#f7ead0!important;border-color:#c8a13a!important}
+.tool-tabs button.active{
+  background:var(--royal-burgundy)!important;color:#fffaf0!important;border-color:var(--royal-burgundy)!important;
+  box-shadow:0 8px 18px rgba(101,31,54,.2)!important;
+}
+.tool-card{
+  background:rgba(255,253,248,.98)!important;
+  border:1px solid #ddc99a!important;
+  box-shadow:0 18px 42px rgba(75,21,40,.075)!important;
+}
+.tool-card-head{border-bottom:1px solid #eadbb9!important}
+.tool-icon{background:linear-gradient(135deg,var(--royal-burgundy),#853b55)!important;border:1px solid #c8a13a;color:#f8e9b5!important}
+.diagram{border-color:#ddc99a!important;background:linear-gradient(180deg,#fffdf8,#f5ead7)!important}
+.segmented{background:#f1e6d2!important;border-color:#dccaa4!important}
+.segmented button.selected{background:var(--royal-burgundy)!important;color:#fff!important}
+
+/* Stronger gold/burgundy controls throughout the labs. */
+.field-input:focus-within{border-color:#c8a13a!important;box-shadow:0 0 0 3px rgba(200,161,58,.12)}
+.result-grid>div{border-color:#e0cfa6!important;background:linear-gradient(135deg,#fff8e9,#f5e8d2)!important}
+.result-grid strong{color:var(--royal-burgundy)!important}
+.explain-box{border-color:#ddc48a!important;background:#fff8e9!important}
+.explain-box button{color:var(--royal-burgundy)!important}
+.accuracy-note{background:linear-gradient(135deg,var(--royal-burgundy),#7d304b)!important;border-color:#c8a13a!important}
+.instrument-gallery .gallery-head h2{color:var(--royal-burgundy)!important}
+.instrument-card{background:linear-gradient(180deg,#fffaf0,#f7eddb)!important;border-color:#ddc99a!important}
+.instrument-card:hover{border-color:#c8a13a!important;box-shadow:0 15px 28px rgba(75,21,40,.1)!important}
+.instrument-orb{background:#f1dfbd!important;color:var(--royal-burgundy)!important;border:1px solid #d6b96d}
+
+/* Make the page feel intentional rather than like a plain white form. */
+.tool-card h2,.gallery-head h2{color:var(--royal-burgundy)!important}
+.modern-lab-page > .accuracy-note{margin-top:22px!important}
+
+@media(max-width:700px){
+  .yantra-page:before,.modern-lab-page:before{margin-left:1%;margin-right:1%}
+  .modern-hero{min-height:245px!important;padding:30px 22px!important}
+  .yantra-library .snap-x > button{width:158px!important}
+}
+
+
+/* ============================================================
+   V6 — SCREENSHOT-MATCHED MAPAK LAB LAYOUT
+   The global category rail is removed. The header becomes the
+   burgundy/gold academic masthead, while the Yantra page uses
+   one full-width laboratory station per instrument.
+   ============================================================ */
+
+/* --- Header: match the dark burgundy / antique-gold reference --- */
+.bm-navbar-top{
+  background:linear-gradient(180deg,#5b1d31 0%,#651f36 100%)!important;
+  border-bottom:3px solid #c9a227!important;
+  box-shadow:0 7px 22px rgba(49,14,28,.18)!important;
+}
+.bm-navbar-top .text-\[\#5B2333\],
+.bm-navbar-top .text-\[\#7A6658\],
+.bm-navbar-top .text-\[\#6B5B52\]{
+  color:#fff8e9!important;
+}
+.bm-navbar-top .bm-brand-logo{
+  background:#fffaf0!important;
+  border-color:#d8b746!important;
+  box-shadow:0 4px 14px rgba(0,0,0,.18)!important;
+}
+.bm-navbar-top .bm-view-switch,
+.bm-navbar-top .bm-nav-button,
+.bm-navbar-top .bm-language{
+  background:rgba(74,18,39,.72)!important;
+  border-color:rgba(201,162,39,.72)!important;
+  color:#fff8e9!important;
+}
+.bm-navbar-top .bm-nav-button:hover,
+.bm-navbar-top .bm-language button:hover{
+  background:rgba(255,248,233,.12)!important;
+}
+.bm-navbar-top .bm-view-switch button{
+  color:#f8e9bd!important;
+}
+.bm-navbar-top .bm-view-switch button[class*="bg-\[\#5B2333\]"],
+.bm-navbar-top .bm-language button[class*="bg-\[\#5B2333\]"]{
+  background:#fff8e9!important;
+  color:#651f36!important;
+}
+.bm-navbar-top .bm-nav-actions{
+  gap:8px!important;
+}
+.bm-navbar-top .font-serif{
+  color:#fffaf0!important;
+}
+.bm-navbar-top p{
+  color:rgba(255,248,233,.78)!important;
+}
+.bm-navbar-top .bg-\[\#F3E5AB\]{
+  background:#c9a227!important;
+  color:#4b1528!important;
+}
+
+/* The old orange/cream category rail is intentionally gone. */
+.bm-category-bar{display:none!important}
+
+/* Converter keeps category switching inside its own content card. */
+.bm-inline-category-tabs{
+  border-top:1px solid #eadbb9;
+  padding-top:14px;
+}
+.bm-inline-category-tab{
+  display:inline-flex;
+  align-items:center;
+  gap:5px;
+  border:1px solid #ddc99a;
+  background:#fffaf0;
+  color:#651f36;
+  border-radius:9px;
+  padding:7px 11px;
+  font:800 11px/1 'Plus Jakarta Sans',sans-serif;
+  cursor:pointer;
+  transition:.18s ease;
+}
+.bm-inline-category-tab:hover{
+  border-color:#c9a227;
+  background:#f8ecd7;
+  transform:translateY(-1px);
+}
+.bm-inline-category-tab.active{
+  background:#651f36;
+  border-color:#651f36;
+  color:#fffaf0;
+  box-shadow:0 5px 13px rgba(101,31,54,.18);
+}
+.bm-inline-category-tab .devanagari{
+  opacity:.78;
+  font-weight:700;
+}
+
+/* --- Yantra page intro --- */
+.mapak-yantra-page{
+  padding-bottom:20px;
+}
+.mapak-yantra-page:before{
+  margin:0 4% 18px!important;
+}
+.mapak-yantra-intro{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:24px;
+  padding:28px 32px;
+  margin-bottom:20px;
+  border:1px solid #d3b55e;
+  border-radius:18px;
+  background:
+    radial-gradient(circle at 88% 20%,rgba(200,161,58,.18),transparent 24%),
+    linear-gradient(135deg,#fffaf0 0%,#f7ecd8 100%);
+  box-shadow:0 15px 35px rgba(75,21,40,.075);
+}
+.mapak-kicker{
+  color:#a97d19;
+  font:900 10px/1 'Plus Jakarta Sans',sans-serif;
+  letter-spacing:.2em;
+  text-transform:uppercase;
+}
+.mapak-yantra-intro h1{
+  margin:7px 0 5px;
+  color:#651f36;
+  font:700 clamp(30px,4vw,44px)/.98 'Cormorant Garamond',Georgia,serif;
+}
+.mapak-yantra-intro h1 span{
+  font-size:.65em;
+  margin-left:7px;
+}
+.mapak-yantra-intro p{
+  max-width:760px;
+  margin:0;
+  color:#66534a;
+  font:500 13px/1.65 'Plus Jakarta Sans',sans-serif;
+}
+.mapak-intro-badge{
+  flex:0 0 auto;
+  min-width:120px;
+  display:flex;
+  align-items:center;
+  gap:10px;
+  padding:13px 16px;
+  border:1px solid #c9a227;
+  border-radius:13px;
+  background:#fffaf0;
+  color:#651f36;
+}
+.mapak-intro-badge strong{
+  font:800 30px/1 'JetBrains Mono',monospace;
+}
+.mapak-intro-badge span{
+  font:800 9px/1.25 'Plus Jakarta Sans',sans-serif;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+}
+
+/* --- One instrument = one horizontal lab station, matching reference --- */
+.mapak-yantra-stack{
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+}
+.mapak-yantra-card{
+  overflow:hidden;
+  border:1px solid #d7bf7c;
+  border-radius:18px;
+  background:#fffdf8;
+  box-shadow:0 15px 36px rgba(75,21,40,.085);
+}
+.mapak-yantra-card-top{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  padding:10px 18px;
+  background:linear-gradient(90deg,#651f36,#722740 52%,#651f36);
+  border-bottom:2px solid #c9a227;
+}
+.mapak-index{
+  color:#f3e5ab;
+  font:900 9px/1 'Plus Jakarta Sans',sans-serif;
+  letter-spacing:.16em;
+}
+.mapak-category{
+  color:#fffaf0;
+  font:700 9px/1 'Plus Jakarta Sans',sans-serif;
+  padding:5px 9px;
+  border:1px solid rgba(201,162,39,.65);
+  border-radius:999px;
+  background:rgba(255,250,240,.08);
+}
+.mapak-yantra-grid{
+  display:grid;
+  grid-template-columns:minmax(390px,.98fr) minmax(450px,1.02fr);
+  gap:0;
+}
+.mapak-lab-column{
+  padding:20px;
+  border-right:1px solid #e1d2ad;
+  background:linear-gradient(180deg,#fffdf7 0%,#f8f0e1 100%);
+}
+.mapak-lab-heading{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  margin-bottom:10px;
+  color:#651f36;
+}
+.mapak-lab-heading span:first-child{
+  display:block;
+  font:800 12px/1.2 'Plus Jakarta Sans',sans-serif;
+}
+.mapak-lab-heading small{
+  display:block;
+  margin-top:4px;
+  color:#806f60;
+  font:600 9px/1.4 'Plus Jakarta Sans',sans-serif;
+}
+.mapak-blueprint-label{
+  flex:0 0 auto;
+  padding:6px 9px;
+  border:1px solid #ddc99a;
+  border-radius:7px;
+  background:#fffaf0;
+  color:#8c3f0d;
+  font:800 8px/1 'Plus Jakarta Sans',sans-serif;
+  text-transform:uppercase;
+  letter-spacing:.05em;
+}
+.mapak-lab-shell{
+  min-width:0;
+}
+.mapak-lab-shell > div{
+  margin:0!important;
+  border-radius:13px!important;
+  box-shadow:none!important;
+}
+
+/* The legacy controls were designed as stand-alone cards; integrate them into the station. */
+.mapak-lab-shell .rounded-2xl{
+  background:#fffaf0!important;
+}
+.mapak-lab-shell .rounded-xl{
+  border-color:#ddc99a!important;
+}
+.mapak-lab-shell input[type="range"]{
+  accent-color:#b5651d!important;
+}
+
+/* --- Right-hand explanatory column --- */
+.mapak-info-column{
+  min-width:0;
+  padding:24px 25px 22px;
+}
+.mapak-title-tags{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:7px;
+  margin-bottom:7px;
+}
+.mapak-title-tags span{
+  display:inline-flex;
+  align-items:center;
+  padding:4px 8px;
+  border:1px solid #d9c58f;
+  border-radius:5px;
+  background:#fffaf0;
+  color:#8c3f0d;
+  font:800 9px/1 'Plus Jakarta Sans',sans-serif;
+}
+.mapak-title-tags .mapak-sanskrit{
+  background:#f3e5ab;
+  color:#651f36;
+  border-color:#d7b84e;
+}
+.mapak-info-column h2{
+  margin:0;
+  color:#651f36;
+  font:700 clamp(27px,3vw,39px)/.98 'Cormorant Garamond',Georgia,serif;
+}
+.mapak-subtitle{
+  margin:5px 0 13px;
+  color:#b5651d;
+  font:700 12px/1.4 'Plus Jakarta Sans',sans-serif;
+}
+.mapak-description{
+  margin:0 0 13px;
+  color:#3e332d;
+  font:500 12px/1.65 'Plus Jakarta Sans',sans-serif;
+}
+.mapak-explanation-box{
+  padding:13px 14px;
+  border:1px solid #dfc98f;
+  border-radius:9px;
+  background:linear-gradient(135deg,#fff9eb,#f7ecd8);
+}
+.mapak-explanation-box > div{
+  display:flex;
+  align-items:flex-start;
+  gap:6px;
+  color:#55453b;
+  font:500 11px/1.55 'Plus Jakarta Sans',sans-serif;
+}
+.mapak-explanation-box strong{
+  flex:0 0 auto;
+  color:#651f36;
+  font-weight:900;
+}
+.mapak-divider{
+  height:1px;
+  margin:9px 0;
+  background:#e2d4b5;
+}
+.mapak-meta-row{
+  display:grid;
+  grid-template-columns:minmax(0,1.3fr) minmax(150px,.7fr);
+  gap:12px;
+  margin-top:13px;
+  padding-top:11px;
+  border-top:1px solid #eadfca;
+}
+.mapak-history{
+  display:flex;
+  align-items:flex-start;
+  gap:7px;
+  color:#695a50;
+  font:600 10px/1.5 'Plus Jakarta Sans',sans-serif;
+}
+.mapak-history svg{
+  flex:0 0 auto;
+  color:#b5651d;
+  margin-top:1px;
+}
+.mapak-modern{
+  align-self:start;
+  padding:8px 10px;
+  border:1px solid #dfcda3;
+  border-radius:7px;
+  background:#f7eddb;
+}
+.mapak-modern small{
+  display:block;
+  margin-bottom:3px;
+  color:#8c3f0d;
+  font:800 8px/1 'Plus Jakarta Sans',sans-serif;
+  text-transform:uppercase;
+}
+.mapak-modern strong{
+  display:block;
+  color:#651f36;
+  font:800 10px/1.35 'Plus Jakarta Sans',sans-serif;
+}
+.mapak-action-row{
+  display:flex;
+  align-items:flex-start;
+  gap:10px;
+  margin-top:12px;
+}
+.mapak-how-button{
+  display:inline-flex;
+  align-items:center;
+  gap:7px;
+  flex:0 0 auto;
+  padding:9px 11px;
+  border:1px solid #c9a227;
+  border-radius:7px;
+  background:#651f36;
+  color:#fffaf0;
+  font:800 10px/1.2 'Plus Jakarta Sans',sans-serif;
+  cursor:pointer;
+  transition:.18s ease;
+}
+.mapak-how-button:hover{
+  background:#7a2b45;
+  transform:translateY(-1px);
+}
+.mapak-limitations{
+  flex:1;
+  min-width:0;
+  color:#77675d;
+  font:500 9px/1.45 'Plus Jakarta Sans',sans-serif;
+}
+.mapak-limitations strong{
+  color:#8c3f0d;
+  font-weight:900;
+}
+.mapak-sources-button{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  width:100%;
+  margin-top:18px;
+  padding:12px;
+  border:1px solid #c9a227;
+  border-radius:9px;
+  background:#fffaf0;
+  color:#651f36;
+  font:800 11px/1 'Plus Jakarta Sans',sans-serif;
+  cursor:pointer;
+}
+.mapak-sources-button:hover{
+  background:#f7ead0;
+}
+
+/* Make the existing legacy lab's diagram use the reference proportions. */
+.mapak-lab-shell .diagram,
+.mapak-lab-shell .relative.w-full{
+  max-width:100%;
+}
+
+/* Responsive: retain the same visual hierarchy without horizontal overflow. */
+@media(max-width:1050px){
+  .mapak-yantra-grid{
+    grid-template-columns:1fr;
+  }
+  .mapak-lab-column{
+    border-right:0;
+    border-bottom:1px solid #e1d2ad;
+  }
+  .mapak-info-column{
+    padding-top:20px;
+  }
+}
+@media(max-width:700px){
+  .mapak-yantra-intro{
+    padding:22px 18px;
+    align-items:flex-start;
+  }
+  .mapak-intro-badge{display:none}
+  .mapak-yantra-intro h1{font-size:32px}
+  .mapak-yantra-intro h1 span{display:block;margin:4px 0 0}
+  .mapak-yantra-card-top{padding:9px 13px}
+  .mapak-lab-column,.mapak-info-column{padding:15px}
+  .mapak-meta-row{grid-template-columns:1fr}
+  .mapak-action-row{flex-direction:column}
+  .mapak-how-button{width:100%;justify-content:center}
+}

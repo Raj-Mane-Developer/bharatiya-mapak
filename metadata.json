@@ -1,0 +1,7 @@
+{
+  "name": "Bharatiya Mapak",
+  "description": "Ancient Indian Measurement System — A physics class explorer and unit converter for students and teachers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+

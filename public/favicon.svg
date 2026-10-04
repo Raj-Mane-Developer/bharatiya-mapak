@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="favGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stopColor="#FFF4D0" />
+      <stop offset="25%" stopColor="#F5D77F" />
+      <stop offset="50%" stopColor="#D9AF43" />
+      <stop offset="75%" stopColor="#AD8120" />
+      <stop offset="100%" stopColor="#8C6314" />
+    </linearGradient>
+    <linearGradient id="favMaroon" x1="30%" y1="0%" x2="70%" y2="100%">
+      <stop offset="0%" stopColor="#8E173D" />
+      <stop offset="50%" stopColor="#6E0F2B" />
+      <stop offset="100%" stopColor="#30030E" />
+    </linearGradient>
+    <radialGradient id="favBg" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stopColor="#FAF2DF" />
+      <stop offset="50%" stopColor="#F3E5C8" />
+      <stop offset="100%" stopColor="#DFC394" />
+    </radialGradient>
+  </defs>
+  <!-- Rounded Shield Background -->
+  <rect width="128" height="128" rx="28" fill="url(#favBg)" stroke="#D4AF37" stroke-width="3" />
+  
+  <g transform="translate(-8, -4) scale(0.44)">
+    <!-- Lotus Flower Left -->
+    <path d="M 50 195 C 58 214 90 220 120 206 C 110 200 70 191 50 195 Z" fill="url(#favMaroon)" stroke="url(#favGold)" stroke-width="2" />
+    <path d="M 54 196 C 36 182 38 162 50 148 C 60 162 67 180 66 197 Z" fill="url(#favGold)" />
+    <path d="M 66 199 C 55 174 62 148 81 133 C 90 154 90 178 81 200 Z" fill="url(#favGold)" />
+    <path d="M 85 201 C 82 170 94 140 115 128 C 119 157 114 186 99 203 Z" fill="url(#favGold)" />
+    <path d="M 101 203 C 107 181 118 160 134 148 C 137 170 130 190 117 203 Z" fill="url(#favGold)" />
+
+    <!-- Top Serif & Upper B Loop -->
+    <path d="M 154 82 C 132 82 110 84 98 83 C 122 95 142 112 154 134 L 154 82 Z" fill="url(#favMaroon)" stroke="url(#favGold)" stroke-width="2" />
+    <path d="M 150 78 C 184 75 226 85 240 112 C 252 135 240 160 212 171 C 179 183 160 180 150 171 C 167 170 196 162 208 146 C 220 130 213 105 184 95 C 167 90 155 88 150 78 Z" fill="url(#favGold)" />
+    <path d="M 154 81 C 186 80 216 92 225 114 C 233 134 219 154 192 162 C 170 168 158 166 153 162 C 167 160 196 150 204 135 C 214 117 202 99 176 91 C 164 87 155 86 154 81 Z" fill="url(#favMaroon)" />
+
+    <!-- Lower B Loop with 3D Bevel -->
+    <path d="M 150 171 C 189 165 245 176 257 212 C 267 243 242 270 201 277 C 151 287 104 302 77 312 C 92 292 126 264 165 249 C 210 231 232 211 217 191 C 205 176 172 172 150 171 Z" fill="url(#favGold)" />
+    <path d="M 153 172 C 183 170 228 183 235 209 C 242 233 222 253 187 261 C 142 271 101 286 75 310 C 82 290 112 255 150 237 C 190 220 214 202 203 187 C 193 174 168 172 153 172 Z" fill="url(#favMaroon)" />
+
+    <!-- Central Compass Gnomon Needle & Ring -->
+    <circle cx="153" cy="24" r="9" fill="url(#favGold)" />
+    <rect x="151" y="32" width="4" height="24" fill="url(#favMaroon)" stroke="url(#favGold)" stroke-width="1" />
+    <circle cx="153" cy="68" r="16" fill="none" stroke="url(#favGold)" stroke-width="5" />
+    <circle cx="153" cy="68" r="16" fill="none" stroke="#50091D" stroke-width="2.5" />
+
+    <!-- Divider Stem & Calibrated Leg -->
+    <rect x="148" y="83" width="10" height="84" fill="url(#favGold)" />
+    <path d="M 145 170 L 79 301 C 89 291 109 265 135 237 L 161 172 Z" fill="url(#favMaroon)" stroke="url(#favGold)" stroke-width="2" />
+    <g stroke="url(#favGold)" stroke-width="2.5" stroke-linecap="round">
+      <line x1="139" y1="189" x2="149" y2="194" />
+      <line x1="130" y1="204" x2="141" y2="210" />
+      <line x1="120" y1="219" x2="134" y2="227" />
+      <line x1="111" y1="234" x2="125" y2="243" />
+      <line x1="101" y1="249" x2="116" y2="259" />
+      <line x1="91" y1="264" x2="107" y2="275" />
+    </g>
+
+    <!-- Compass Central Boss Hinge -->
+    <circle cx="153" cy="171" r="20" fill="url(#favGold)" stroke="#5A3500" stroke-width="1.5" />
+    <circle cx="153" cy="171" r="14" fill="url(#favMaroon)" stroke="url(#favGold)" stroke-width="2" />
+    <circle cx="153" cy="171" r="6.5" fill="url(#favGold)" />
+  </g>
+</svg>

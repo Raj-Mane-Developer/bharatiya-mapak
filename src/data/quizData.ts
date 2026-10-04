@@ -1,0 +1,83 @@
+import { QuizQuestion } from '../types';
+
+export const QUIZ_QUESTIONS: QuizQuestion[] = [
+  {
+    id: 1,
+    question: 'Which ancient Indian unit was measured using the width of your index finger?',
+    plainHint: 'Think of the smallest body-based measurement on your hand.',
+    options: ['Angula', 'Hasta', 'Yojana', 'Danda'],
+    correctIndex: 0,
+    explanation: 'Correct! "Angula" literally means finger in Sanskrit and was equal to about 1.76 cm (the width of 8 barley grains placed side by side).',
+    funFact: 'Ancient Indian temple builders used the chief sculptor’s finger width as the base scale for the entire temple!',
+  },
+  {
+    id: 2,
+    question: 'Why did ancient goldsmiths and jewelers use the bright red "Ratti" seed as a weight?',
+    plainHint: 'Think about how uniform natural seeds from the same plant can be.',
+    options: [
+      'Because they smelled sweet like flowers',
+      'Because nature makes every Ratti seed almost identical in weight (~0.12 grams)',
+      'Because red seeds were magical',
+      'Because they weighed exactly 1 kilogram each',
+    ],
+    correctIndex: 1,
+    explanation: 'Correct! The Abrus precatorius (Gunja) seed is famous in botany for its remarkably consistent mass (~0.12 g), making it nature’s own precision balance weight.',
+    funFact: 'The Hindi idiom "Ratti bhar bhi nahi" (not even a tiny bit) comes directly from this seed!',
+  },
+  {
+    id: 3,
+    question: 'How heavy was 1 ancient "Seer" compared to our modern metric kilogram?',
+    plainHint: 'Think of a 1-liter bottle of water or a large head of cabbage.',
+    options: [
+      'It was tiny, only 5 grams',
+      'It was almost exactly 1 kilogram (933 grams / 0.93 kg)',
+      'It was huge, about 500 kilograms',
+      'It weighed 50 kilograms',
+    ],
+    correctIndex: 1,
+    explanation: 'Correct! 1 Seer was 80 tolas = 933.1 grams. Because it was already 93% of a kilogram, switching to the metric system in 1958 was very natural for Indian families.',
+    funFact: 'People used to say "Seer ko Sava-Seer" when finding a worthy match!',
+  },
+  {
+    id: 4,
+    question: 'How does the "Ghatika Yantra" water clock measure a period of 24 minutes?',
+    plainHint: 'Think of a floating cup in a bowl of water with a tiny hole at the bottom.',
+    options: [
+      'Water boils on a fire for 24 minutes',
+      'A copper bowl with a tiny pinhole floats in water, slowly fills, and sinks in 24 minutes',
+      'Water spins a waterwheel with a bell',
+      'A candle burns down in water',
+    ],
+    correctIndex: 1,
+    explanation: 'Correct! The floating copper cup slowly admits water through a standardized micro-orifice until its buoyancy is overcome, sinking with a gentle clink every 24 minutes.',
+    funFact: 'Indian temple guards struck a bronze gong 60 times a day, once every time the Ghatika cup sank!',
+  },
+  {
+    id: 5,
+    question: 'Why is a "Bigha" of land 27,900 sq ft in Uttar Pradesh, but only 9,070 sq ft in Punjab?',
+    plainHint: 'This shows why physics teachers teach standardized SI units!',
+    options: [
+      'Because Punjab receives less rain than Uttar Pradesh',
+      'Because different kingdoms and states used their own local measuring rods before modern standardization',
+      'Because cows were smaller in Uttar Pradesh',
+      'Because soil is heavier in Bihar',
+    ],
+    correctIndex: 1,
+    explanation: 'Correct! Prior to uniform national standards, each royal administration used its own local survey rod (Lagga/Jarib). This is a classic demonstration of why scientists invented international standard units (like square meters)!',
+    funFact: 'In modern government revenue records, both local Bighas and metric Hectares are recorded side-by-side.',
+  },
+  {
+    id: 6,
+    question: 'Which ancient Sanskrit number term from the Yajurveda is still used in Indian banking and news today?',
+    plainHint: '100,000 (ten thousand times ten) or 10,000,000 (ten million).',
+    options: [
+      'Lakṣa (Lakh) & Koti (Crore)',
+      'Octillion & Nonillion',
+      'Dozen & Score',
+      'Pound & Shilling',
+    ],
+    correctIndex: 0,
+    explanation: 'Correct! Lakṣa (1,00,000) became modern "Lakh" and Koti (1,00,00,000) became modern "Crore" — both preserved from 3,000-year-old Vedic mathematics in continuous daily use!',
+    funFact: 'India is one of the only countries in the world whose modern banking system groups numbers by 2s (Lakhs/Crores) after thousands!',
+  },
+];
